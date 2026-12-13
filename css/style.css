@@ -1,0 +1,130 @@
+:root {
+    --fondo-verde: url('./img/fondo-verde');
+    --fondo-icon: url('./img/odin-lined.png');
+}
+:user-invalid {
+  border-color: #dc2626;
+}
+@font-face {
+  font-family: 'mynorse';
+  src: url('./fonts/norse/Norse.otf') format('opentype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'mynorsebold';
+  src: url('./fonts/norse/Norsebold.otf') format('opentype');
+  font-weight: 700;
+}
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.left {
+    background-image: var(--fondo-verde);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    min-width: 40vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+   
+}
+.left-container {
+    background: black;
+    opacity: 0.5;
+    margin-top: 40%;
+    min-height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.boton-part {
+    color: white;
+    font-size: 10px;
+    text-align: center;
+}
+.odin-icon {
+    background-image: var(--fondo-icon);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 40px;
+    min-width: 40px;
+}
+ .odin-title {
+    font-family: 'mynorsebold';
+    font-size: 50px;
+    color: white;
+}
+
+.container {
+    display: flex;
+    height: 100%;
+}
+.right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.one {
+    background-color: hsl(0, 0%, 98%);
+    height: 100%;
+    padding-left: 30px;
+    padding-top: 10%;
+    padding-bottom: 30px;
+    && p {
+        font-size: 20px;
+    }
+}
+
+.two {
+    background-color: white;
+    box-shadow: 0 40px 59px -2px rgba(0, 0, 0, 0.5);
+    padding-left: 30px;
+    padding-bottom: 30px;
+}
+.three {
+    background-color: hsl(0, 0%, 98%);
+    height: 100%;
+    padding-left: 30px;
+    padding-top: 20px;
+    && span {
+        color: darkolivegreen;
+        font-weight: 900;
+    }
+}
+.form {
+    display: flex;
+}
+.part2 {
+    padding-left: 50px;
+}
+.cel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 5px 0px;  
+    && input {
+        padding: 6px 8px;
+        border-radius: 4px;
+        font-size: 16px;
+        font-family: inherit;
+    }
+    && input:focus {
+        outline: 2px solid #005fcc;
+        outline-offset: 2px;
+        background-color: #f0f8ff;
+    }
+}
+.btn {
+    width: 200px;
+    height: 50px;
+    border-radius: 4px;
+    background-color: darkolivegreen;
+    font-weight: 900;
+    color: white;
+}
